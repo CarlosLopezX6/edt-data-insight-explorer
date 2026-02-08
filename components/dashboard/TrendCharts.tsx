@@ -34,7 +34,7 @@ const metricConfig: Record<
         suffix: "",
     },
     inventoryRotation: {
-        label: "Rotacion",
+        label: "Rotación",
         color: "hsl(200 80% 55%)",
         prefix: "",
         suffix: "x",
@@ -83,7 +83,7 @@ export const TrendCharts = ({ data }: TrendChartProps) => {
             <CardHeader className="flex flex-col gap-4 pb-2 sm:flex-row sm:items-center sm:justify-between">
 
                 <CardTitle className="text-lg font-semibold text-foreground">
-                    Tendencia Historica
+                    Tendencia Histórica
                 </CardTitle>
 
                 <Tabs
@@ -95,7 +95,7 @@ export const TrendCharts = ({ data }: TrendChartProps) => {
                             Ventas
                         </TabsTrigger>
                         <TabsTrigger value="inventoryRotation" className="text-xs cursor-pointer">
-                            Rotacion
+                            Rotación
                         </TabsTrigger>
                         <TabsTrigger value="availableInventory" className="text-xs cursor-pointer">
                             Inventario

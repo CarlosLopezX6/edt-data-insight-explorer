@@ -26,18 +26,18 @@ export const KPICards = ({ summary }: KPICardsProps) => {
             description: "Valor monetario vendido",
         },
         {
-            title: "Rotacion de Inventario",
+            title: "Rotación de Inventario",
             value: `${summary.avgRotation}x`,
             trend: summary.rotationTrend,
             icon: <RefreshCw className="h-5 w-5" />,
-            description: "Indice de desplazamiento",
+            description: "Índice de desplazamiento",
         },
         {
             title: "Inventario Disponible",
             value: `${summary.currentInventory.toLocaleString()} uds`,
             trend: summary.inventoryTrend,
             icon: <Package className="h-5 w-5" />,
-            description: "Stock actual en almacen",
+            description: "Stock actual en almacén",
         },
     ]
 

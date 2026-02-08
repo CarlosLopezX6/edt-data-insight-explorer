@@ -2,7 +2,7 @@ import { Loader2, Sparkles } from "lucide-react"
 
 
 const loadingMessages = [
-    "Calculando metricas...",
+    "Calculando métricas...",
     "Analizando tendencias...",
     "Generando insights...",
 ];

@@ -17,11 +17,11 @@ export interface FilterState {
 }
 
 export const categoryLabels: Record<Category, string> = {
-    all: "Todas las Categorias",
+    all: "Todas las Categorías",
     calzado: "Calzado",
     ropa: "Ropa",
     accesorios: "Accesorios",
-    electronica: "Electronica",
+    electronica: "Electrónica",
 }
 
 export const zoneLabels: Record<Zone, string> = {
@@ -33,10 +33,10 @@ export const zoneLabels: Record<Zone, string> = {
 }
 
 export const periodLabels: Record<TimePeriod, string> = {
-  "7d": "7 dias",
-  "14d": "14 dias",
-  "30d": "30 dias",
-  "90d": "90 dias",
+    "7d": "7 días",
+    "14d": "14 días",
+    "30d": "30 días",
+    "90d": "90 días",
 }
 
 
@@ -151,38 +151,38 @@ export function getAIInsights(filters: FilterState, summary: KPISummary): string
 
     if (summary.salesTrend > 5) {
         insights.push(
-            `Las ventas muestran una tendencia positiva de +${summary.salesTrend}% en el periodo seleccionado. 
+            `Las ventas muestran una tendencia positiva de +${summary.salesTrend}% en el período seleccionado. 
             Se recomienda mantener el nivel de inventario para satisfacer la demanda creciente.`
         );
     } else if (summary.salesTrend < -5) {
         insights.push(
-            `Se detecta una caida en ventas de ${summary.salesTrend}%. 
+            `Se detecta una caída en ventas de ${summary.salesTrend}%. 
             Considere revisar la estrategia de precios o promociones para impulsar el volumen.`
         );
     } else {
         insights.push(
-            `Las ventas se mantienen estables en el periodo actual. 
-            Es un buen momento para optimizar margenes y reducir costos operativos.`
+            `Las ventas se mantienen estables en el período actual. 
+            Es un buen momento para optimizar márgenes y reducir costos operativos.`
         );
     }
 
     if (summary.avgRotation < 3) {
-        const catLabel = filters.category !== "all" ? categoryLabels[filters.category] : "general"
+        const catLabel = filters.category !== "all" ? categoryLabels[filters.category] : "general";
 
         insights.push(
-            `Se detecta baja rotacion de inventario (${summary.avgRotation}x) en la categoria ${catLabel}. 
-            Evaluar descuentos o bundling para acelerar el desplazamiento de mercancia.`
+            `Se detecta baja rotación de inventario (${summary.avgRotation}x) en la categoría ${catLabel}. 
+            Evaluar descuentos o estrategias de bundling para acelerar el desplazamiento de mercancía.`
         );
     } else {
         insights.push(
-            `La rotacion de inventario es saludable (${summary.avgRotation}x). 
+            `La rotación de inventario es saludable (${summary.avgRotation}x). 
             El stock se desplaza a un ritmo adecuado para mantener la liquidez.`
         );
     }
 
     if (summary.currentInventory > 2000) {
         insights.push(
-            `El inventario disponible (${summary.currentInventory.toLocaleString()} unidades) esta por encima del promedio. 
+            `El inventario disponible (${summary.currentInventory.toLocaleString()} unidades) está por encima del promedio. 
             Considere reducir pedidos a proveedores temporalmente.`
         );
     } else if (summary.currentInventory < 1200) {

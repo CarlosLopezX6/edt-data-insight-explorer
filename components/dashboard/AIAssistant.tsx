@@ -25,7 +25,7 @@ export const AIAssistant = ({ insights, isLoading }: AIAssistantProps) => {
                                 Asistente IA
                             </CardTitle>
                             <p className="text-xs text-muted-foreground">
-                                Insights generados automaticamente
+                                Insights generados automáticamente
                             </p>
                         </div>
                     </div>
