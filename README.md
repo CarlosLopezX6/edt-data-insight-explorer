@@ -133,7 +133,7 @@ La aplicación estará disponible en:
   _https://github.com/CarlosLopezX6/edt-data-insight-explorer_
 
 - 🚀 **Demo en Vercel:**  
-  _(pendiente)_
+  _https://edt-data-insight-explorer-carlos-lopez.vercel.app/_
 
 ---
 
